@@ -376,6 +376,11 @@ Project Link: [https://github.com/iamtyroon/imvo](https://github.com/iamtyroon/i
 
 ## Acknowledgments
 
+To note this Project was originally made by Ben Cobley in 2025, and i just added extra features to it and remixed it from the Google AI studio platform coz i liked it and thought i could add some more features and personalize it to my taste. Iam a big fan of your work sir.
+@Ben Cobley
+<https://github.com/bencobley>
+PLease reach out if you dont want this project on here, i can take it down. Sorry for any inconvinience.
+
 * [Google Gemini API](https://ai.google.dev/)
 * [Three.js](https://threejs.org/)
 * [Tailwind CSS](https://tailwindcss.com)
